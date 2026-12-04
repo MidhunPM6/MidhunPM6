@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
-  <img alt="Midhun P M — Full Stack Developer, Flutter, React, Next.js, NestJS and Node.js" src="assets/header-dark.png" width="1200">
-</picture>
+![Midhun P M — software engineer banner with colorful retro CRT computer illustration and Flutter, React, Next.js, NestJS, and Node.js skills](assets/header-developer.png)
 
 Building web and mobile applications at **Flytdeck AI**. My stack includes Flutter, React, Next.js, Node.js, and NestJS, with a focus on offline-first experiences, reliable APIs, and maintainable architecture.
 
