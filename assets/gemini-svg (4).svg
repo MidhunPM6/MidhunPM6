@@ -1,0 +1,166 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="1" y="1" width="591" height="181" rx="18" fill="#090909" stroke="#242424" stroke-width="1.5" />
+  <rect x="28" y="22" width="182" height="24" rx="4" fill="#FF8000" />
+  <text x="119" y="38" text-anchor="middle" fill="#090909" font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.2">
+    FRONTEND &amp; MOBILE
+  </text>
+
+  <g font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="12" font-weight="600" fill="#FFFFFF">
+    
+    <rect x="28" y="62" width="96" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="76" y="80" text-anchor="middle">JavaScript</text>
+
+    <rect x="132" y="62" width="96" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="180" y="80" text-anchor="middle">TypeScript</text>
+
+    <rect x="236" y="62" width="58" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="265" y="80" text-anchor="middle">Dart</text>
+
+    <rect x="302" y="62" width="60" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="332" y="80" text-anchor="middle">HTML</text>
+
+    <rect x="370" y="62" width="54" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="397" y="80" text-anchor="middle">CSS</text>
+
+    <rect x="432" y="62" width="84" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="474" y="80" text-anchor="middle">React.js</text>
+
+    
+    <rect x="28" y="98" width="76" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="66" y="116" text-anchor="middle">Next.js</text>
+
+    <rect x="112" y="98" width="118" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="171" y="116" text-anchor="middle">Redux Toolkit</text>
+
+    <rect x="238" y="98" width="110" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="293" y="116" text-anchor="middle">Tailwind CSS</text>
+
+    <rect x="356" y="98" width="74" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="393" y="116" text-anchor="middle">Flutter</text>
+
+    <rect x="438" y="98" width="84" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="480" y="116" text-anchor="middle">Riverpod</text>
+
+    
+    <rect x="28" y="134" width="196" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="126" y="152" text-anchor="middle">Drift (Offline-First DB)</text>
+  </g>
+
+  
+  <rect x="608" y="1" width="591" height="181" rx="18" fill="#090909" stroke="#242424" stroke-width="1.5" />
+  <rect x="635" y="22" width="262" height="24" rx="4" fill="#FF8000" />
+  <text x="766" y="38" text-anchor="middle" fill="#090909" font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.2">
+    BACKEND, AUTH &amp; ARCHITECTURE
+  </text>
+
+  <g font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="12" font-weight="600" fill="#FFFFFF">
+    
+    <rect x="635" y="62" width="76" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="673" y="80" text-anchor="middle">Node.js</text>
+
+    <rect x="719" y="62" width="96" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="767" y="80" text-anchor="middle">Express.js</text>
+
+    <rect x="823" y="62" width="110" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="878" y="80" text-anchor="middle">RESTful APIs</text>
+
+    <rect x="941" y="62" width="90" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="986" y="80" text-anchor="middle">Socket.IO</text>
+
+    
+    <rect x="635" y="98" width="54" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="662" y="116" text-anchor="middle">JWT</text>
+
+    <rect x="697" y="98" width="112" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="753" y="116" text-anchor="middle">Google OAuth</text>
+
+    <rect x="817" y="98" width="62" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="848" y="116" text-anchor="middle">RBAC</text>
+
+    <rect x="887" y="98" width="54" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="914" y="116" text-anchor="middle">OTP</text>
+
+    <rect x="949" y="98" width="136" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="1017" y="116" text-anchor="middle">Stripe Webhooks</text>
+
+    
+    <rect x="635" y="134" width="152" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="711" y="152" text-anchor="middle">Clean Architecture</text>
+
+    <rect x="795" y="134" width="56" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="823" y="152" text-anchor="middle">MVC</text>
+
+    <rect x="859" y="134" width="118" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="918" y="152" text-anchor="middle">Microservices</text>
+  </g>
+
+  
+  <rect x="1" y="198" width="591" height="181" rx="18" fill="#090909" stroke="#242424" stroke-width="1.5" />
+  <rect x="28" y="219" width="254" height="24" rx="4" fill="#FF8000" />
+  <text x="155" y="235" text-anchor="middle" fill="#090909" font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.2">
+    DATABASES, QUEUES &amp; CACHING
+  </text>
+
+  <g font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="12" font-weight="600" fill="#FFFFFF">
+    
+    <rect x="28" y="258" width="102" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="79" y="276" text-anchor="middle">PostgreSQL</text>
+
+    <rect x="138" y="258" width="90" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="183" y="276" text-anchor="middle">MongoDB</text>
+
+    <rect x="236" y="258" width="88" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="280" y="276" text-anchor="middle">TypeORM</text>
+
+    
+    <rect x="28" y="294" width="68" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="62" y="312" text-anchor="middle">Redis</text>
+
+    <rect x="104" y="294" width="76" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="142" y="312" text-anchor="middle">BullMQ</text>
+  </g>
+
+  <text x="28" y="354" fill="#71717A" font-family="&#39;Avenir Next&#39;, &#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="12.5" font-weight="500">
+    Relational &amp; document modeling · High-throughput async workers · Cache-aside patterns
+  </text>
+
+  
+  <rect x="608" y="198" width="591" height="181" rx="18" fill="#090909" stroke="#242424" stroke-width="1.5" />
+  <rect x="635" y="219" width="230" height="24" rx="4" fill="#FF8000" />
+  <text x="750" y="235" text-anchor="middle" fill="#090909" font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.2">
+    CLOUD, DEVOPS &amp; WORKFLOW
+  </text>
+
+  <g font-family="&#39;Cascadia Code&#39;, &#39;JetBrains Mono&#39;, &#39;SFMono-Regular&#39;, Consolas, monospace" font-size="12" font-weight="600" fill="#FFFFFF">
+    
+    <rect x="635" y="258" width="74" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="672" y="276" text-anchor="middle">Docker</text>
+
+    <rect x="717" y="258" width="68" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="751" y="276" text-anchor="middle">CI/CD</text>
+
+    <rect x="793" y="258" width="58" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="822" y="276" text-anchor="middle">AWS</text>
+
+    <rect x="859" y="258" width="150" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="934" y="276" text-anchor="middle">GCP Cloud Storage</text>
+
+    
+    <rect x="635" y="294" width="50" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="660" y="312" text-anchor="middle">Git</text>
+
+    <rect x="693" y="294" width="74" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="730" y="312" text-anchor="middle">GitHub</text>
+
+    <rect x="775" y="294" width="84" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="817" y="312" text-anchor="middle">Postman</text>
+
+    <rect x="867" y="294" width="58" height="28" rx="6" fill="#151515" stroke="#2B2B2B" />
+    <text x="896" y="312" text-anchor="middle">Jira</text>
+  </g>
+
+  <text x="635" y="354" fill="#71717A" font-family="&#39;Avenir Next&#39;, &#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="12.5" font-weight="500">
+    Containerized builds · Automated deployment pipelines · Production API testing
+  </text>
+</svg>
