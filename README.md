@@ -1,66 +1,50 @@
-<!-- ===================== HERO BENTO ===================== -->
-<p align="center">
-  <a href="https://www.buildbymidhun.me/">
-    <img src="./assets/hero.svg" alt="Midhun P M — Full Stack Developer at Flytdeck AI" width="100%"/>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <img alt="Midhun P M — Full Stack Developer, Flutter, React, Next.js, NestJS and Node.js" src="assets/header-dark.png" width="1200">
+</picture>
 
-<p align="center">
-  <a href="https://www.buildbymidhun.me/"><kbd>&nbsp;&nbsp;&nbsp;Portfolio ↗&nbsp;&nbsp;&nbsp;</kbd></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/midhunpm6060"><kbd>&nbsp;&nbsp;&nbsp;LinkedIn ↗&nbsp;&nbsp;&nbsp;</kbd></a>&nbsp;&nbsp;
-  <a href="mailto:midhunpm6060@gmail.com"><kbd>&nbsp;&nbsp;&nbsp;Email Me ↗&nbsp;&nbsp;&nbsp;</kbd></a>
-</p>
+Building web and mobile applications at **Flytdeck AI**. My stack includes Flutter, React, Next.js, Node.js, and NestJS, with a focus on offline-first experiences, reliable APIs, and maintainable architecture.
 
-<p align="center">
-  <sub>
-    <a href="#about">01. About</a> &nbsp;·&nbsp;
-    <a href="#tech-stack">02. Stack</a> &nbsp;·&nbsp;
-    <a href="#featured-projects">03. Projects</a> &nbsp;·&nbsp;
-    <a href="#career-journey">04. Journey</a> &nbsp;·&nbsp;
-    <a href="#github-activity">05. Activity</a> &nbsp;·&nbsp;
-    <a href="#lets-connect">06. Connect</a>
-  </sub>
-</p>
-
-<br/>
-
-<!-- ===================== ABOUT BENTO ===================== -->
-<a id="about"></a>
-<p align="center">
-  <img src="./assets/about-bento.svg" alt="About Midhun P M and Core Engineering Strengths" width="100%"/>
-</p>
-
-<br/>
-
-<!-- ===================== TECH STACK BENTO ===================== -->
-<a id="tech-stack"></a>
-<p align="center">
-  <img src="./assets/stack-bento.svg" alt="Midhun P M Full Stack Technology Matrix" width="100%"/>
-</p>
-
-<details>
-<summary><sub><code>▸ VIEW SEARCHABLE TEXT STACK</code></sub></summary>
-<br/>
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `JavaScript` · `TypeScript` · `Dart` · `HTML` · `CSS` |
-| **Frontend** | `React.js` · `Next.js` · `Redux Toolkit` · `Tailwind CSS` |
-| **Mobile** | `Flutter` · `Riverpod` · `Drift (Offline-first)` |
-| **Backend & Real-time** | `Node.js` · `Express.js` · `Socket.IO` · `RESTful APIs` |
-| **Databases & ORM** | `PostgreSQL` · `MongoDB` · `TypeORM` |
-| **Queues & Caching** | `Redis` · `BullMQ` |
-| **Auth & Payments** | `JWT` · `Google OAuth` · `RBAC` · `OTP` · `Stripe Webhooks` |
-| **Cloud & DevOps** | `Docker` · `CI/CD` · `AWS` · `GCP Cloud Storage` |
-| **Architecture & Tools** | `Clean Architecture` · `MVC` · `Microservices` · `Git` · `GitHub` · `Postman` · `Jira` |
-
-</details>
+[Portfolio ↗](https://www.buildbymidhun.me/)　·　[LinkedIn ↗](https://www.linkedin.com/in/midhunpm6060)　·　[Email ↗](mailto:midhunpm6060@gmail.com)
 
 ---
 
-<!--
-TODO before committing:
-1. Replace the "#" links: WorkBridge Live Demo, WorkBridge Backend, Gemini Source.
-2. Check the LinkedIn URL.
-3. Check that the architecture diagrams match how your projects are actually built.
--->
+## Featured work
+
+<sub>MARITIME SOFTWARE · PROFESSIONAL WORK</sub>
+
+### KNOTICAL — Ship management application
+
+A cross-platform Flutter application that helps vessel crews manage planned maintenance and inventory, including workflows where connectivity is limited.
+
+**Focus:** Offline-first mobile experiences, maintainable application architecture, and operational workflows.
+
+`Flutter` `Dart` `Riverpod` `Drift`
+
+## Selected personal projects
+
+| Project | What it does |
+| :--- | :--- |
+| **WorkBridge** | Job search, resume building, and interview preparation in one platform for job seekers. |
+| **Truth Files** | A mystery puzzle game where players investigate evidence, decode clues, and connect related discoveries. |
+
+## Engineering toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **Mobile** | Flutter, Dart, Riverpod, Drift |
+| **Web** | React, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, HTML, CSS |
+| **Backend** | Node.js, NestJS, Express.js, REST APIs, Socket.IO, BullMQ, Redis |
+| **Data** | PostgreSQL, MongoDB, TypeORM |
+| **Authentication & payments** | JWT, Google OAuth, RBAC, OTP, Stripe webhooks |
+| **Infrastructure** | Docker, CI/CD, AWS, Google Cloud Storage |
+| **Engineering practices** | Clean Architecture, MVC, microservices, Git, GitHub, Postman, Jira |
+
+## About me
+
+Before moving into software development, I spent **4+ years in IT and customer support**. That experience still shapes how I build software. I think about the people using it when something goes wrong and the developers who will maintain it later.
+
+**Open to full stack and backend roles.** Based in Trivandrum, Kerala, India.
+
+[Get in touch ↗](mailto:midhunpm6060@gmail.com)
